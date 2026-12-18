@@ -19,7 +19,7 @@ HTML = """
     </style>
 </head>
 <body>
-    <h2>Quan ly User - Table user(id, name)</h2>
+    <h2>Quan ly User - Feature Add Users (PR Merged)</h2>
     <p><b>SV:</b> Vo Thanh Thai Anh | <b>MSSV:</b> DH52300096 | <b>DB:</b> {{ db_type }}</p>
     <form method="POST" action="/add">
         <input type="text" name="name" placeholder="Nhap ten user..." required>
